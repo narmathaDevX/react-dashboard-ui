@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+/* 🌙 DARK MODE */
+body {
+  background: radial-gradient(circle at 20% 20%, #1e1b4b, #020617 80%);
+  color: white;
+  min-height: 100vh;
+  font-family: system-ui, sans-serif;
+}
+
+/* ☀️ LIGHT MODE — CLEAN (NO GREY MESS) */
+html.light body {
+  background: #f8fafc;
+  color: #111;
+}
+
+/* 🔥 GLASS FIX */
+html.light .bg-white\/5 {
+  background: #ffffff;
+}
+
+html.light .bg-white\/10 {
+  background: #f1f5f9;
+}
+
+html.light .border-white\/10 {
+  border-color: #e2e8f0;
+}
+
+/* ✨ REMOVE DULL TEXT */
+html.light .text-gray-400 {
+  color: #64748b;
+}
+
+html.light .text-purple-300 {
+  color: #7c3aed;
+}
+
+/* 💎 SHADOW UPGRADE */
+html.light .shadow-md {
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* ✨ Smooth UI */
+* {
+  transition: all 0.2s ease-in-out;
+}
+
+/* 🌊 Wave */
+@keyframes waveMove {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50px); }
+}
+
+.animate-wave {
+  animation: waveMove 6s linear infinite alternate;
+}
+
+/* 🔥 Fade */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.5s ease-in-out;
+}
